@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Hotel Website</title>
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   <!-- swiper js cdn link -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <!-- custom css link -->
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- header -->
+
+   <header class="header">
+
+      <a href="#" class="logo"> 
+          <img src="images/logo.png" alt="Marcelino's Logo">
+            Marcelino's
+      </a>
+
+      <nav class="navbar">
+         <a href="#home">home</a>
+         <a href="#about">about</a>
+         <a href="#room">room</a>
+         <a href="#services">services</a>
+         <a href="#gallery">gallery</a>
+         <a href="#review">review</a>
+         <a href="#faq">faq</a>
+         <a href="#reservation" class="btn"> book now</a>
+      </nav>
+
+      <div id="menu-btn" class="fas fa-bars"></div>
+
+   </header>
+
+   <!-- end -->
+
+   <!-- Home Section HTML -->
+
+   <section class="home" id="home">
+       <div class="swiper home-slider">
+           <div class="swiper-wrapper">
+               <div class="swiper-slide slide" style="background: url(images/image1.jpg) no-repeat;">
+                   <div class="content">
+                       <h3 class="fade-item">Elegant Venue</h3>
+                       <h2 class="fade-item">Make Your Stay <br> Comfortable</h2>
+                       <div class="button-group">
+                           <a href="#" class="btn fade-item">OUR ROOM</a>
+                           <a href="#" class="btn btn-outline fade-item">BOOK ROOM</a>
+                       </div>
+                   </div>
+               </div>
+               <div class="swiper-slide slide" style="background: url(images/image2.jpg) no-repeat;">
+                   <div class="content">
+                       <h3 class="fade-item">Elegant Venue</h3>
+                       <h2 class="fade-item">Make Your Stay <br> Comfortable</h2>
+                       <div class="button-group">
+                           <a href="#" class="btn fade-item">OUR ROOM</a>
+                           <a href="#" class="btn btn-outline fade-item">BOOK ROOM</a>
+                       </div>
+                   </div>
+               </div>
+               <div class="swiper-slide slide" style="background: url(images/image3.jpg) no-repeat;">
+                   <div class="content">
+                       <h3 class="fade-item">Elegant Venue</h3>
+                       <h2 class="fade-item">Make Your Stay <br> Comfortable</h2>
+                       <div class="button-group">
+                           <a href="#" class="btn fade-item">OUR ROOM</a>
+                           <a href="#" class="btn btn-outline fade-item">BOOK ROOM</a>
+                       </div>
+                   </div>
+               </div>
+           </div>
+           <div class="swiper-button-next"></div>
+           <div class="swiper-button-prev"></div>
+       </div>
+   </section>
+
+   <!-- end -->
+
+   <!-- availability -->
+
+   <div class="container"> <!-- Add container div -->
+       <section class="availability">
+           <form action="">
+               <div class="box">
+                   <p>check in <span>*</span></p>
+                   <input type="date" class="input" required>
+               </div>
+               <div class="box">
+                   <p>check out <span>*</span></p>
+                   <input type="date" class="input" required>
+               </div>
+               <div class="box">
+                   <p>adults <span>*</span></p>
+                   <select name="adults" id="" class="input" required>
+                       <option value="">Select adults</option>
+                       <option value="1">1 adult</option>
+                       <option value="2">2 adults</option>
+                       <option value="3">3 adults</option>
+                       <option value="4">4 adults</option>
+                       <option value="5">5 adults</option>
+                       <option value="6">6 adults</option>
+                   </select>
+               </div>
+               <div class="box">
+                   <p>children <span>*</span></p>
+                   <select name="child" id="" class="input" required>
+                       <option value="">Select children</option>
+                       <option value="0">0 children</option>
+                       <option value="1">1 child</option>
+                       <option value="2">2 children</option>
+                       <option value="3">3 children</option>
+                       <option value="4">4 children</option>
+                       <option value="5">5 children</option>
+                       <option value="6">6 children</option>
+                   </select>
+               </div>
+               <div class="box">
+                   <p>rooms <span>*</span></p>
+                   <select name="rooms" id="" class="input" required>
+                       <option value="">Select rooms</option>
+                       <option value="1">1 room</option>
+                       <option value="2">2 rooms</option>
+                       <option value="3">3 rooms</option>
+                       <option value="4">4 rooms</option>
+                       <option value="5">5 rooms</option>
+                       <option value="6">6 rooms</option>
+                   </select>
+               </div>
+               <div class="box">
+                  <input type="submit" value="check availability" class="btn">
+               </div>
+           </form>
+       </section>
+   </div>
+
+   <!-- end -->
+
+   <!-- about -->
+
+   <section class="about" id="about">
+      <h1 class="heading">about <span>us</span></h1>
+      <div class="row">
+          <div class="image">
+              <img src="images/logo.png" alt="Luxury Hotel Interior">
+          </div>
+          <div class="content">
+              <h3>Welcome to Marcelino's</h3>
+              <p>where elegance meets celebration. Perfect for weddings, parties, and life’s most cherished moments, our venue blends timeless beauty with unforgettable experiences</p>
+              
+              
+             <div class="philosophy">
+               <div class="philosophy-item">
+                   <i class="fas fa-gem"></i>
+                   <h4>Timeless Elegance</h4>
+                   <p>Marcelino’s Place offers a refined venue where every celebration is crafted with sophistication and lasting beauty.</p>
+               </div>
+               <div class="philosophy-item">
+                   <i class="fas fa-glass-cheers"></i>
+                   <h4>Elegant Gatherings</h4>
+                   <p>A sophisticated venue designed for weddings, parties, and life’s cherished occasions.</p>
+               </div>
+               <div class="philosophy-item">
+                   <i class="fas fa-hands-helping"></i>
+                   <h4>Refined Hospitality</h4>
+                   <p>We blend elegance with heartfelt service for every celebration.</p>
+               </div>
+            </div>
+
+          </div>
+      </div>
+   </section>
+
+   <!-- end -->
+
+   <!-- room -->
+
+   <section class="room" id="room">
+
+      <h1 class="heading">our <span>room</span></h1>
+
+      <div class="swiper room-slider">
+
+         <div class="swiper-wrapper">
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/room-1.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/mroom1.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/mroom2.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/mroom3.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/mroom4.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/mroom5.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <span class="price">₱900/night</span>
+                  <img src="images/mroom6.jpg" alt="">
+                  <a href="#" class="fas fa-shopping-cart"></a>
+               </div>
+               <div class="content">
+                  <h3>exclusive room</h3>
+                  <p>Stay in comfort and style with our exclusive room. Perfect for relaxation and convenience.</p>
+                  <div class="stars">
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star"></i>
+                     <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <a href="#" class="btn">book now</a>
+               </div>
+            </div>
+
+         </div>
+
+         <div class="swiper-pagination"></div>
+
+      </div>
+
+   </section>
+
+   <!-- end -->
+
+   <!-- services -->
+      <section class="services" id="services">
+
+         <h1 class="heading">our <span>services</span></h1>
+         <div class="box-container">
+             <div class="box">
+                 <i class="fas fa-swimming-pool"></i>
+                 <h3>swimming pool</h3>
+                 <p>Enjoy a refreshing dip in our luxurious swimming pool.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-utensils"></i>
+                 <h3>food & drink</h3>
+                 <p>Savor delicious cuisines and beverages crafted just for you.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-hotel"></i>
+                 <h3>restaurant</h3>
+                 <p>Dine in elegance at our on-site restaurant offering diverse menus.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-dumbbell"></i>
+                 <h3>fitness</h3>
+                 <p>Stay active and healthy in our state-of-the-art fitness center.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-spa"></i>
+                 <h3>beauty spa</h3>
+                 <p>Relax and rejuvenate with our exclusive spa treatments.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-umbrella-beach"></i>
+                 <h3>resort beach</h3>
+                 <p>Unwind on the serene sands of our private resort beach.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-concierge-bell"></i>
+                 <h3>24/7 concierge</h3>
+                 <p>Experience top-tier hospitality with round-the-clock concierge services.</p>
+             </div>
+             <div class="box">
+                 <i class="fas fa-parking"></i>
+                 <h3>valet parking</h3>
+                 <p>Enjoy hassle-free parking with our professional valet service.</p>
+             </div>
+         </div>
+      </section>
+      <!-- end -->
+
+   <!-- gallery -->
+
+   <section class="gallery" id="gallery">
+
+      <h1 class="heading">our <span>gallery</span></h1>
+
+      <div class="swiper gallery-slider">
+
+         <div class="swiper-wrapper">
+
+            <div class="swiper-slide slide">
+               <img src="images/gal1.jpg" alt="">
+               <div class="icon">
+                  <i class="fas fa-magnifying-glass-plus"></i>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <img src="images/gal2.jpg" alt="">
+               <div class="icon">
+                  <i class="fas fa-magnifying-glass-plus"></i>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <img src="images/gal3.jpg" alt="">
+               <div class="icon">
+                  <i class="fas fa-magnifying-glass-plus"></i>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <img src="images/gal4.jpg" alt="">
+               <div class="icon">
+                  <i class="fas fa-magnifying-glass-plus"></i>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <img src="images/gal5.jpg" alt="">
+               <div class="icon">
+                  <i class="fas fa-magnifying-glass-plus"></i>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <img src="images/gal6.jpg" alt="">
+               <div class="icon">
+                  <i class="fas fa-magnifying-glass-plus"></i>
+               </div>
+            </div>
+
+         </div>
+
+      </div>
+
+   </section>
+
+   <div class="popup-image">
+      <div class="popup-header">
+         <span class="image-count">2 / 6</span>
+         <span class="close-btn">&times;</span>
+      </div>
+      <button class="prev-btn">&#10094;</button>
+      <button class="next-btn">&#10095;</button>
+      <img src="" alt="">
+   </div>
+
+   <!-- end -->
+
+   <!-- review -->
+
+   <section class="review" id="review">
+
+      <div class="swiper review-slider">
+         <div class="swiper-wrapper">
+
+            <div class="swiper-slide slide">
+               <h2 class="heading">client's <span>review</span></h2>
+               <i class="fas fa-quote-right"></i>
+               <p>Absolutely exceptional stay! The attention to detail in service was remarkable. From the moment we arrived, the staff went above and beyond to ensure our comfort. The private beach access made our honeymoon truly unforgettable.</p>
+               <div class="user">
+                  <img src="images/pic-1.png" alt="">
+                  <div class="user-info">
+                     <h3>john deo</h3>
+                     <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <h2 class="heading">client's <span>review</span></h2>
+               <i class="fas fa-quote-right"></i>
+               <p>Absolutely exceptional stay! The attention to detail in service was remarkable. From the moment we arrived, the staff went above and beyond to ensure our comfort. The private beach access made our honeymoon truly unforgettable.</p>
+               <div class="user">
+                  <img src="images/pic-2.png" alt="">
+                  <div class="user-info">
+                     <h3>john deo</h3>
+                     <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <h2 class="heading">client's <span>review</span></h2>
+               <i class="fas fa-quote-right"></i>
+               <p>Absolutely exceptional stay! The attention to detail in service was remarkable. From the moment we arrived, the staff went above and beyond to ensure our comfort. The private beach access made our honeymoon truly unforgettable.</p>
+               <div class="user">
+                  <img src="images/pic-3.png" alt="">
+                  <div class="user-info">
+                     <h3>john deo</h3>
+                     <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <h2 class="heading">client's <span>review</span></h2>
+               <i class="fas fa-quote-right"></i>
+               <p>Absolutely exceptional stay! The attention to detail in service was remarkable. From the moment we arrived, the staff went above and beyond to ensure our comfort. The private beach access made our honeymoon truly unforgettable.</p>
+               <div class="user">
+                  <img src="images/pic-4.png" alt="">
+                  <div class="user-info">
+                     <h3>john deo</h3>
+                     <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <h2 class="heading">client's <span>review</span></h2>
+               <i class="fas fa-quote-right"></i>
+               <p>Absolutely exceptional stay! The attention to detail in service was remarkable. From the moment we arrived, the staff went above and beyond to ensure our comfort. The private beach access made our honeymoon truly unforgettable.</p>
+               <div class="user">
+                  <img src="images/pic-5.png" alt="">
+                  <div class="user-info">
+                     <h3>john deo</h3>
+                     <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <h2 class="heading">client's <span>review</span></h2>
+               <i class="fas fa-quote-right"></i>
+               <p>Absolutely exceptional stay! The attention to detail in service was remarkable. From the moment we arrived, the staff went above and beyond to ensure our comfort. The private beach access made our honeymoon truly unforgettable.</p>
+               <div class="user">
+                  <img src="images/pic-6.png" alt="">
+                  <div class="user-info">
+                     <h3>john deo</h3>
+                     <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+         <div class="swiper-pagination"></div>
+      </div>
+
+   </section>
+
+   <!-- end -->
+
+   <!-- faq -->
+
+   <section class="faqs" id="faq">
+       <h1 class="heading">frequently <span>asked</span> questions</h1>
+       <div class="row">
+           <!-- Contact Form Section -->
+           <div class="contact-form">
+               <h3 class="sub-heading">Contact Us</h3>
+               <form action="#" method="POST">
+                   <div class="input-box">
+                       <input type="text" placeholder="Full Name" required>
+                   </div>
+                   <div class="input-box">
+                       <input type="email" placeholder="Email Address" required>
+                   </div>
+                   <div class="input-box">
+                       <input type="tel" placeholder="Phone Number">
+                   </div>
+                   <div class="input-box">
+                       <select required>
+                           <option value="" disabled selected>Subject</option>
+                           <option value="booking">Booking Inquiry</option>
+                           <option value="support">Customer Support</option>
+                           <option value="feedback">Feedback</option>
+                           <option value="other">Other</option>
+                       </select>
+                   </div>
+                   <div class="input-box">
+                       <textarea placeholder="Your Message" required></textarea>
+                   </div>
+                   <button type="submit" class="btn">Send Message</button>
+               </form>
+           </div>
+
+           <!-- FAQ Section -->
+           <div class="content">
+               <div class="box">
+                   <h3>What payment methods do you accept?</h3>
+                   <p>We accept all major credit cards including Visa, MasterCard, American Express, and Discover. We also accept digital payments through PayPal and direct bank transfers for group bookings.</p>
+               </div>
+               <div class="box">
+                   <h3>What is your check-in and check-out time?</h3>
+                   <p>Our standard check-in time is 3:00 PM and check-out time is 11:00 AM. Early check-in and late check-out can be arranged based on availability for an additional fee.</p>
+               </div>
+               <div class="box">
+                   <h3>Is breakfast included in the room rate?</h3>
+                   <p>Yes, all our room rates include a complimentary breakfast buffet served at our main restaurant from 6:30 AM to 10:30 AM daily, featuring both continental and hot breakfast options.</p>
+               </div>
+               <div class="box">
+                   <h3>Do you offer airport transfer services?</h3>
+                   <p>Yes, we provide airport pickup and drop-off services. Please contact our concierge at least 24 hours in advance to arrange your transfer and confirm the rates.</p>
+               </div>
+               <div class="box">
+                   <h3>Is there a cancellation fee?</h3>
+                   <p>Cancellations made 48 hours prior to check-in are free of charge. Late cancellations or no-shows may incur a fee equivalent to one night's stay.</p>
+               </div>
+               <div class="box">
+                   <h3>Do you offer airport transfer services?</h3>
+                   <p>Yes, we provide airport pickup and drop-off services. Please contact our concierge at least 24 hours in advance to arrange your transfer and confirm the rates.</p>
+               </div>
+               <div class="box">
+                   <h3>Is there a cancellation fee?</h3>
+                   <p>Cancellations made 48 hours prior to check-in are free of charge. Late cancellations or no-shows may incur a fee equivalent to one night's stay.</p>
+               </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- end -->
+
+   <!-- reservation -->
+
+   <section class="reservation" id="reservation">
+
+      <h1 class="heading">book <span>now</span></h1>
+
+      <form action="">
+
+         <div class="container">
+
+            <div class="box">
+               <p>name <span>*</span></p>
+               <input type="text" class="input" placeholder="Your Name">
+            </div>
+
+            <div class="box">
+               <p>email <span>*</span></p>
+               <input type="text" class="input" placeholder="Your Email">
+            </div>
+
+            <div class="box">
+               <p>check in <span>*</span></p>
+               <input type="date" class="input">
+            </div>
+
+            <div class="box">
+               <p>check out <span>*</span></p>
+               <input type="date" class="input">
+            </div>
+
+            <div class="box">
+               <p>adults <span>*</span></p>
+               <select name="adults" class="input">
+                  <option value="1">1 adults</option>
+                  <option value="2">2 adults</option>
+                  <option value="3">3 adults</option>
+                  <option value="4">4 adults</option>
+                  <option value="5">5 adults</option>
+                  <option value="6">6 adults</option>
+               </select>
+            </div>
+
+            <div class="box">
+               <p>children <span>*</span></p>
+               <select name="child" class="input">
+                  <option value="1">1 child</option>
+                  <option value="2">2 child</option>
+                  <option value="3">3 child</option>
+                  <option value="4">4 child</option>
+                  <option value="5">5 child</option>
+                  <option value="6">6 child</option>
+               </select>
+            </div>
+
+            <div class="box">
+               <p>rooms <span>*</span></p>
+               <select name="rooms" class="input">
+                  <option value="1">1 rooms</option>
+                  <option value="2">2 rooms</option>
+                  <option value="3">3 rooms</option>
+                  <option value="4">4 rooms</option>
+                  <option value="5">5 rooms</option>
+                  <option value="6">6 rooms</option>
+               </select>
+            </div>
+
+            <div class="box">
+               <p>room type <span>*</span></p>
+               <select name="type" class="input">
+                  <option value="1">exclusive rooms</option>
+                  <option value="2">family rooms</option>
+                  <option value="3">daily rooms</option>
+                  <option value="4">panoramic rooms</option>
+               </select>
+            </div>
+   
+         </div>
+
+         <input type="submit" value="check availability" class="btn">
+
+      </form>
+
+   </section>
+
+   <!-- end -->
+
+   <!-- footer -->
+
+   <section class="footer">
+
+      <div class="box-container">
+
+         <div class="box">
+             <h3 class="brand-name">Marcelino's Resort Hotel</h3>
+             <p class="info-text">Experience luxury and comfort at its finest. <br> Subscribe to our newsletter for exclusive offers and updates.</p>
+             <form class="newsletter-form">
+                 <input type="email" placeholder="Enter your email">
+                 <button type="submit">Subscribe</button>
+             </form>
+         </div>
+
+         <div class="box">
+             <h3>contact info</h3>
+             <a href="#"> <i class="fas fa-phone"></i> +63 966-4667-689 </a>
+             <a href="#"> <i class="fas fa-phone"></i> +63 945-6009-145</a>
+             <a href="#"> <i class="fas fa-envelope"></i> kb.dacera@mlgcl.edu.ph</a>
+             <a href="#"> <i class="fas fa-map"></i> Hilongos, Leyte</a>
+             <div class="share">
+                 <a href="#" class="fab fa-facebook-f"></a>
+                 <a href="#" class="fab fa-instagram"></a>
+                 <a href="#" class="fab fa-twitter"></a>
+                 <a href="#" class="fab fa-pinterest"></a>
+             </div>
+         </div>
+
+         <div class="box">
+             <h3>Quick Links</h3>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Home</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> About</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Rooms</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Services</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Gallery</a>
+              <a href="#"> <i class="fas fa-arrow-right"></i> Review</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Contact Us</a>
+         </div>
+
+         <div class="box">
+             <h3>Extra Links</h3>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Refund Policy</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Terms & Conditions</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Privacy Policy</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> FAQs</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Careers</a>
+             <a href="#"> <i class="fas fa-arrow-right"></i> Sitemap</a>
+         </div>
+
+
+      </div>
+
+      <div class="credit">&copy; 2025 Marcelino’s Place | All Rights Reserved.</div>
+
+
+   </section>
+
+   <!-- end -->
+
+
+   <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
